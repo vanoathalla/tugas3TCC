@@ -1,0 +1,12 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '--build-arg'
+      - 'VITE_API_URL=https://g-43-491016.as.r.appspot.com'
+      - '-t'
+      - 'gcr.io/g-43-491016/notes-frontend'
+      - '.'
+
+images:
+  - 'gcr.io/g-43-491016/notes-frontend'

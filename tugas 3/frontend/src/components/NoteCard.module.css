@@ -1,0 +1,76 @@
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e5e5ea;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.body {
+  margin-bottom: 16px;
+}
+
+.judul {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1c1c1e;
+  margin-bottom: 8px;
+  letter-spacing: -0.3px;
+}
+
+.isi {
+  font-size: 0.95rem;
+  color: #3a3a3c;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.tanggal {
+  font-size: 0.78rem;
+  color: #8e8e93;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btnEdit {
+  padding: 9px 18px;
+  background: #f2f2f7;
+  color: #1c1c1e;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btnEdit:hover {
+  background: #e5e5ea;
+}
+
+.btnDelete {
+  padding: 9px 18px;
+  background: #ff3b30;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btnDelete:hover {
+  background: #d32f2f;
+}
